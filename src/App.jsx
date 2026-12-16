@@ -204,24 +204,15 @@ function App() {
           <nav className={`nav-links ${menuOpen ? 'open' : ''}`}>
             <a href="#accueil" onClick={closeMenu}>Accueil</a>
             <a href="#services" onClick={closeMenu}>Services</a>
-            <a href="#videos" onClick={closeMenu}>Vidéos</a>
+            <a href="#videos" onClick={closeMenu}>EGS en action</a>
             <a href="#expertise" onClick={closeMenu}>Notre expertise</a>
             <a href="#apropos" onClick={closeMenu}>À propos</a>
             <a href="#contact" onClick={closeMenu}>Contact</a>
-            <a
-              href={getWhatsAppLink()}
-              target="_blank"
-              rel="noreferrer"
-              className="btn btn-primary btn-sm nav-mobile-cta"
-              onClick={closeMenu}
-            >
-              Devis gratuit <IconArrow />
-            </a>
           </nav>
 
           <div className="nav-right">
             <a href={getWhatsAppLink()} target="_blank" rel="noreferrer" className="btn btn-primary btn-sm nav-desktop-cta">
-              Devis gratuit <IconArrow />
+              Nous contacter <IconArrow />
             </a>
             <button
               type="button"
@@ -253,7 +244,7 @@ function App() {
             <p className="hero-subtitle">
               <strong>ELECTRO GROUPE SERVICE SARL (EGS SARL)</strong> conçoit, installe et maintient
               vos réseaux Courant Fort (CFO) et Courant Faible (CFA), vos groupes électrogènes,
-              systèmes solaires et équipements informatiques à Yaoundé.
+              systèmes solaires et équipements informatiques au Cameroun.
             </p>
 
             <div className="hero-actions">
@@ -295,8 +286,8 @@ function App() {
               <p>Courant fort, courant faible, onduleurs, serveurs et autonomie solaire.</p>
               <div className="bars">
                 <div className="bar-row">
-                  <span>Installation Bâtiment</span>
-                  <div className="bar"><i style={{ width: '95%' }}></i></div>
+                  <span>Electricité du bâtiment</span>
+                  <div className="bar"><i style={{ width: '100%' }}></i></div>
                 </div>
                 <div className="bar-row">
                   <span>Maintenance & Dépannage</span>
@@ -304,24 +295,16 @@ function App() {
                 </div>
                 <div className="bar-row">
                   <span>Systèmes Solaires</span>
-                  <div className="bar"><i style={{ width: '90%' }}></i></div>
+                  <div className="bar"><i style={{ width: '100%' }}></i></div>
                 </div>
-              </div>
-            </div>
-
-            <div className="visual-card floating-card-1">
-              <div className="float-icon orange"><IconSun /></div>
-              <div>
-                <strong>Énergie Solaire</strong>
-                <span>Installation & Maintenance</span>
-              </div>
-            </div>
-
-            <div className="visual-card floating-card-2">
-              <div className="float-icon green"><IconServer /></div>
-              <div>
-                <strong>Onduleurs & Serveurs</strong>
-                <span>Fourniture & Sécurisation</span>
+                <div className="bar-row">
+                  <span>Sécrétariat bureautique</span>
+                  <div className="bar"><i style={{ width: '100%' }}></i></div>
+                </div>
+                <div className="bar-row">
+                  <span>Vente de matériels informatiques et electriques</span>
+                  <div className="bar"><i style={{ width: '100%' }}></i></div>
+                </div>
               </div>
             </div>
           </div>
@@ -332,7 +315,7 @@ function App() {
       <section className="stats-strip">
         <div className="container stats-grid">
           <div className="stat-item reveal">
-            <strong>11+</strong>
+            <strong>+11</strong>
             <span>Services techniques couverts</span>
           </div>
           <div className="stat-item reveal">
@@ -413,7 +396,7 @@ function App() {
       <section id="videos" className="section videos-section">
         <div className="container">
           <div className="section-header reveal">
-            <span className="eyebrow">EGS SARL EN VIDÉO</span>
+            <span className="eyebrow">EGS SARL EN ACTION</span>
             <h2>Découvrez notre équipe et nos services en action</h2>
             <p>
               Regardez nos interventions sur le terrain et profitez de notre offre spéciale de Noël.
@@ -464,7 +447,7 @@ function App() {
             <span className="eyebrow">MÉTHODE EGS SARL</span>
             <h2>Une intervention rigoureuse, du diagnostic à la mise en service</h2>
             <p className="section-lead">
-              Nous accompagnons les particuliers, entreprises et administrations à Ahala Etoa et dans tout Yaoundé.
+              Nous accompagnons les particuliers, entreprises et administrations à Ahala Etoa et dans tout le Cameroun.
             </p>
             <div className="steps-list">
               <div className="step-item">
@@ -626,6 +609,7 @@ function App() {
                 <option>Onduleurs et serveurs</option>
                 <option>Accessoires de téléphone</option>
                 <option>Secrétariat bureautique</option>
+                <option>Autre</option>
               </select>
             </div>
             <div className="form-group">
