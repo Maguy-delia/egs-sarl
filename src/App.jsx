@@ -6,8 +6,8 @@ const VIDEOS = [
   {
     id: 1,
     src: '/video/presentation.mp4',
-    title: 'EGS SARL en action',
-    subtitle: 'Présentation de notre équipe et de nos services',
+    title: 'SERVICES EGS',
+    subtitle: 'Présentation de nos services',
     badge: 'Présentation',
     isPromo: false,
   },
@@ -15,16 +15,16 @@ const VIDEOS = [
     id: 2,
     src: '/video/installation.mp4',
     title: 'Installation Électrique CFO / CFA',
-    subtitle: 'Études, câblage, tableaux et mise en service',
-    badge: '30 secondes',
+    subtitle: 'Mise en place des supports et installation de panneaux photovoltaïques.',
+    badge: 'EGS en action',
     isPromo: false,
   },
   {
     id: 3,
     src: '/video/promo-noel.mp4',
     title: 'Grande Promo de Noël 🎄',
-    subtitle: 'Matériels IT & devis services IT au prix du Père Noël',
-    badge: '🎅 Offre spéciale 15s',
+    subtitle: 'Découvrez des équipements informatiques et des services au prix du Père Noël',
+    badge: '🎅 Offre spéciale',
     isPromo: true,
   },
 ];
@@ -397,7 +397,7 @@ function App() {
         <div className="container">
           <div className="section-header reveal">
             <span className="eyebrow">EGS SARL EN ACTION</span>
-            <h2>Découvrez notre équipe et nos services en action</h2>
+            <h2>Découvrez nos services et notre équipe en action</h2>
             <p>
               Regardez nos interventions sur le terrain et profitez de notre offre spéciale de Noël.
             </p>
